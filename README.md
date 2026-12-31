@@ -1,8 +1,8 @@
 # 16-Bit-CPU
-This will be a 16 bit Pipelined CPU with a custom ISA based closely on RISC-V, to be brought all the way to the tapout stage (just not fabricated).  This will be an opportunity explore several open source options to industry standard tools.
+This will be a 16 bit Pipelined CPU with a custom ISA based closely on RISC-V, to be brought all the way to the tapeout stage (just not fabricated).  This will be an opportunity explore several open source options to industry standard tools.
 
 ## Targets
-The CPU will target 2 GHz with an average IPC of 0.8 across a multitude of realistic workloads.  To make this more realistic, this will have to be achieved with dynamic latencies simulated to closely mirror DDR1 or DDR2 (altough actual CAS latencies are yet to be considered).
+The CPU will target 2 GHz with an average IPC of 0.8 across a multitude of realistic workloads.  To make this more realistic, this will have to be achieved with dynamic latencies simulated to closely mirror DDR1 or DDR2 (although actual CAS latencies are yet to be considered).
 Area and power targets are yet to be made but the target node will be FreePDK45.
 
 ## Phases
